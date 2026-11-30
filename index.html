@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>Товарный бизнес — без воды</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--k:#000;--w:#fff;--l:#262626;--d:'Unbounded','Arial Black',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--k);color:var(--w);font:400 clamp(15px,1.5vw,18px)/1.6 Inter,system-ui,sans-serif;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom)}
+h1,h2,h3,.btn,.logo,.big,summary,.n{font-family:var(--d);font-weight:900;text-transform:uppercase;line-height:1.04;letter-spacing:-.02em}
+.bgt{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;display:flex;flex-direction:column;justify-content:space-around}
+.bgt div{white-space:nowrap;width:max-content;font:900 24vw/1 var(--d);color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.14);animation:sl 45s linear infinite;translate:0 var(--py,0)}
+.bgt div:nth-child(2){animation-direction:reverse;animation-duration:60s}
+@keyframes sl{to{transform:translateX(-50%)}}
+.nav,main,footer{position:relative;z-index:1}
+.nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top)) 22px 14px;background:linear-gradient(#000 40%,transparent)}
+.logo{font-size:1rem}
+.btn{display:inline-block;padding:16px 26px;border:2px solid var(--w);color:var(--w);text-decoration:none;font-size:.8rem;transition:.25s}
+.btn.f,.btn:hover{background:var(--w);color:var(--k)}.btn.f:hover{background:var(--k);color:var(--w)}
+section{max-width:1100px;margin:0 auto;padding:clamp(70px,12vw,140px) 22px}
+h2{font-size:clamp(1.9rem,6.5vw,4.6rem);margin-bottom:clamp(30px,5vw,60px)}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:110px;position:relative}
+h1{font-size:clamp(2.6rem,11vw,8.2rem)}
+.ln{display:block;overflow:hidden;padding-bottom:.04em}
+.ln i{display:block;font-style:normal;transform:translateY(110%);animation:up .95s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*.13s)}
+.o{color:transparent;-webkit-text-stroke:2px var(--w)}
+@keyframes up{to{transform:none}}
+.hero p{max-width:52ch;margin:34px 0;color:#d4d4d4}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+.bdg{position:absolute;right:22px;bottom:9vh;width:clamp(96px,16vw,150px);animation:rot 14s linear infinite}
+.bdg text{fill:#fff;font:700 10.5px var(--d);letter-spacing:1px}
+@keyframes rot{to{transform:rotate(360deg)}}
+.tick{background:var(--w);color:var(--k);transform:rotate(-2.5deg);margin:30px -6vw;overflow:hidden;padding:14px 0;position:relative;z-index:2}
+.tk{display:flex;width:max-content;animation:sl 28s linear infinite;font:900 1.3rem var(--d);text-transform:uppercase;white-space:nowrap}
+.steps{position:relative;padding-left:62px;--p:0}
+.steps::before,.steps::after{content:'';position:absolute;left:21px;top:0;width:2px;background:var(--l);bottom:0}
+.steps::after{background:var(--w);bottom:auto;height:calc(var(--p)*100%)}
+.st{position:relative;padding-bottom:58px;opacity:.35;transition:opacity .5s}.st.on{opacity:1}
+.n{position:absolute;left:-62px;top:-4px;width:44px;height:44px;display:grid;place-items:center;border:2px solid var(--w);background:var(--k);font-size:.9rem;transition:.4s}
+.st.on .n{background:var(--w);color:var(--k);transform:scale(1.15) rotate(8deg)}
+.st h3{font-size:clamp(1.2rem,3.4vw,2rem);margin-bottom:10px}.st p{color:#cfcfcf;max-width:60ch}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.in{display:grid;gap:12px;align-content:start}
+label{display:flex;justify-content:space-between;align-items:center;gap:14px;border:2px solid var(--l);padding:14px 16px;transition:.2s}
+label:focus-within{border-color:var(--w)}
+input{width:110px;background:none;border:0;border-bottom:2px solid var(--w);color:var(--w);font:700 1.1rem Inter,sans-serif;text-align:right;outline:0}
+.res{background:var(--w);color:var(--k);padding:clamp(22px,4vw,38px)}
+.big{font-size:clamp(2.2rem,8vw,4.6rem);margin:8px 0 18px;word-break:break-word}
+.bar{height:16px;background:#d4d4d4}.bar i{display:block;height:100%;background:var(--k);width:var(--m,0%);transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.res small{display:block;margin-top:14px;color:#444}
+details{border-top:2px solid var(--w);padding:24px 0}details:last-of-type{border-bottom:2px solid var(--w)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-size:clamp(1.05rem,2.8vw,1.6rem)}
+summary::-webkit-details-marker{display:none}summary::after{content:'+';font-size:1.8em;line-height:.7;transition:transform .35s}
+details[open] summary::after{transform:rotate(135deg)}
+details p{margin-top:16px;color:#d0d0d0;max-width:68ch}
+.mods{display:grid;gap:0;margin-bottom:34px}
+.mod{display:flex;gap:18px;align-items:baseline;border-top:2px solid var(--l);padding:20px 14px;transition:.25s}
+.mod:hover{background:var(--w);color:var(--k);padding-left:28px}.mod b{font:900 .9rem var(--d)}
+.fm{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-bottom:34px}
+.card{border:2px solid var(--w);padding:clamp(22px,4vw,34px);display:flex;flex-direction:column;gap:12px;transition:transform .3s}
+.card:hover{transform:translateY(-8px) rotate(-.8deg)}.card.w{background:var(--w);color:var(--k)}
+.card .big{margin:0}.card ul{padding-left:18px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:30px}
+.two p{color:#d0d0d0;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;margin-top:34px}
+.stats div{border:2px solid var(--w);padding:22px;margin:0 -1px -1px 0}.stats b{display:block;font:900 clamp(1.6rem,4.5vw,2.6rem) var(--d)}
+footer{text-align:center;padding:90px 22px 70px;border-top:2px solid var(--w)}
+footer h2{margin-bottom:28px}footer small{display:block;margin-top:34px;color:#8a8a8a}
+.rv{opacity:0;transform:translateY(46px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.st{opacity:1;transform:none}.ln i{transform:none}}
+</style></head><body>
+<div class="bgt" aria-hidden="true"><div></div><div></div><div></div></div>
+<header class="nav"><span class="logo">Товарка</span><a class="btn" href="https://t.me/vadimm00090" target="_blank" rel="noopener">Написать</a></header>
+<main>
+<section class="hero">
+<h1><span class="ln"><i style="--i:0">Покупай</i></span><span class="ln"><i style="--i:1">в Китае.</i></span><span class="ln"><i class="o" style="--i:2">Продавай</i></span><span class="ln"><i class="o" style="--i:3">у себя.</i></span></h1>
+<p>Товарный бизнес простыми словами: находишь товар, продаёшь с наценкой, закупаешь под уже оплаченный заказ. Ниже — схема, калькулятор прибыли и разбор мифов.</p>
+<div class="row"><a class="btn f" href="https://t.me/vadimm00090" target="_blank" rel="noopener">Хочу обучиться</a><a class="btn" href="#how">Смотреть схему</a></div>
+<svg class="bdg" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cp" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#cp">СТАРТ БЕЗ ВЛОЖЕНИЙ ✦ СТАРТ БЕЗ ВЛОЖЕНИЙ ✦</textPath></text><text x="60" y="70" text-anchor="middle" font-size="28">↗</text></svg>
+</section>
+<div class="tick" aria-hidden="true"><div class="tk"></div></div>
+
+<section id="how"><h2 class="rv">Как это работает</h2>
+<div class="steps" id="steps">
+<div class="st"><span class="n">1</span><h3>Нашёл товар</h3><p>Изучил нишу, нашёл надёжного поставщика. Деньги на этом шаге не нужны — нужно время.</p></div>
+<div class="st"><span class="n">2</span><h3>Выставил с наценкой</h3><p>Телеграм-канал с живой аудиторией, Авито или любая другая площадка. Цена — с запасом на логистику, рекламу и твою работу.</p></div>
+<div class="st"><span class="n">3</span><h3>Получил предоплату</h3><p>Собрал заявки и принял оплату. Пока клиент не заплатил, ты ничего не покупаешь.</p></div>
+<div class="st"><span class="n">4</span><h3>Закупил и отправил</h3><p>Заказал у поставщика под оплаченный заказ и отправил клиенту. Никаких остатков на складе и никаких замороженных денег.</p></div>
+</div></section>
+
+<section id="calc"><h2 class="rv">Откуда берётся прибыль</h2>
+<p class="rv" style="margin:-30px 0 34px;color:#cfcfcf;max-width:60ch">Пример: умные часы с завода за 1 200 ₽, клиенту — за 2 990 ₽. Поменяй цифры под свой товар.</p>
+<div class="calc rv"><div class="in">
+<label>Закупка, ₽<input type="number" inputmode="numeric" value="1200"></label>
+<label>Доставка и растаможка, ₽<input type="number" inputmode="numeric" value="450"></label>
+<label>Реклама, ₽<input type="number" inputmode="numeric" value="350"></label>
+<label>Налоги и прочее, ₽<input type="number" inputmode="numeric" value="200"></label>
+<label>Цена продажи, ₽<input type="number" inputmode="numeric" value="2990"></label></div>
+<div class="res"><span>Чистая прибыль с одной продажи</span><div class="big" id="pr">0 ₽</div><div class="bar"><i id="bar"></i></div><small id="mg"></small></div></div></section>
+
+<section id="faq"><h2 class="rv">Что говорят про товарку</h2>
+<details class="rv"><summary>«Это мошенничество»</summary><p>Наценка есть в любой торговле: магазин у дома покупает батон за 20 ₽ и продаёт за 35. Продавец берёт на себя риски — деньги в товар, логистику, рекламу, упаковку, возвраты. Честная работа — это прозрачность, качество и уважение к клиенту.</p></details>
+<details class="rv"><summary>«Без вложений не стартануть»</summary><p>Есть две схемы без закупки заранее. Дропшиппинг с российскими поставщиками: выставил товар, принял оплату, передал заказ поставщику — он отправил клиенту. И предзаказ: заявки, предоплата, закупка в Китае, отправка. На старте нужны время, канал с живой аудиторией и желание.</p></details>
+<details class="rv"><summary>«На этом нельзя зарабатывать»</summary><p>Физические товары нужны всегда. Рынок широкий, а ассортимент можно менять под спрос и сезон — поэтому бизнес растёт быстрее, чем кажется. Главное: качество, логистика и грамотное продвижение.</p></details></section>
+
+<section id="learn"><h2 class="rv">Обучение ресейлу</h2>
+<div class="mods rv">
+<div class="mod"><b>1</b>Введение в бизнес: схема и площадки</div>
+<div class="mod"><b>2</b>Работа с поставщиками: Китай, посредники, заказы</div>
+<div class="mod"><b>3</b>Доставка и клиенты: скрипты, возражения, приёмка</div>
+<div class="mod"><b>4</b>Продвижение: TikTok, Telegram, блогеры</div>
+<div class="mod"><b>5</b>Масштабирование: автоматизация, партнёрка, финансы</div></div>
+<div class="fm">
+<div class="card rv"><h3>База</h3><div class="big">7 000 ₽</div><ul><li>Все материалы</li><li>Доступ в закрытый канал</li></ul></div>
+<div class="card w rv"><h3>Наставничество</h3><div class="big">15 000 ₽</div><ul><li>Всё из базы</li><li>4 недели полного ведения</li><li>Разбор твоих задач и ошибок</li><li>Постоянные созвоны</li></ul></div></div>
+<a class="btn f" href="https://t.me/vadimm00090" target="_blank" rel="noopener">Написать «Хочу обучиться»</a></section>
+
+<section id="shop"><h2 class="rv">OPWEAR STORE</h2>
+<div class="two rv"><div><p>Доставка вещей из Китая под заказ: одежда, обувь, куртки и многое другое. Срок до нас — 7–14 дней.</p><p>Отправка по всей России.</p></div>
+<div><p>Парфюмерия из ОАЭ: отливанты по 10 мл от 800 ₽, флаконы по 100 мл — по запросу.</p><a class="btn" href="https://t.me/vadmanager09" target="_blank" rel="noopener">Заказать: @vadmanager09</a></div></div></section>
+
+<section id="me"><h2 class="rv">Кто за этим стоит</h2>
+<div class="two rv"><p>Меня зовут Вадим. Больше года в товарном бизнесе, сейчас строю личный бренд и иду к цели — 1 000 000 ₽ в месяц. В блоге: как стартовать без бюджета, как совмещать учёбу и бизнес, как находить клиентов и превращать их в постоянных.</p>
+<div><a class="btn f" href="https://t.me/+TSUqezO66d5kZTRi" target="_blank" rel="noopener">Читать блог</a></div></div>
+<div class="stats rv"><div><b data-n="1" data-u="+ год">0</b>в товарке</div><div><b data-n="50000" data-u=" ₽">0</b>в месяц — первый рубеж</div><div><b data-n="400000" data-u=" ₽+">0</b>за 5 месяцев</div></div></section>
+</main>
+<footer><h2>Начни с одного сообщения</h2><div class="row" style="justify-content:center"><a class="btn f" href="https://t.me/vadimm00090" target="_blank" rel="noopener">Обучение: @vadimm00090</a><a class="btn" href="https://t.me/vadmanager09" target="_blank" rel="noopener">Заказ: @vadmanager09</a></div><small>Цифры о доходе — слова автора, не гарантия результата.</small></footer>
+<script>
+const $=s=>document.querySelector(s),fmt=n=>n.toLocaleString('ru-RU');
+const T='ТОВАРНЫЙ БИЗНЕС ✦ ';document.querySelectorAll('.bgt div').forEach(d=>d.textContent=T.repeat(8));
+const K='ПРЕДЗАКАЗ ✦ ДОСТАВКА ИЗ КИТАЯ ✦ 7–14 ДНЕЙ ✦ БЕЗ ВЛОЖЕНИЙ ✦ ';$('.tk').innerHTML=`<span>${K.repeat(4)}</span><span>${K.repeat(4)}</span>`;
+function tw(el,to,u=''){const f=+el.dataset.v||0,s=performance.now();el.dataset.v=to;(function a(t){const p=Math.min(1,(t-s)/700),e=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(f+(to-f)*e))+u;if(p<1)requestAnimationFrame(a)})(s)}
+const inp=[...document.querySelectorAll('.calc input')];
+function calc(){const [a,b,c,d,p]=inp.map(i=>+i.value||0),cost=a+b+c+d,pr=p-cost;tw($('#pr'),pr,' ₽');
+ $('#bar').parentNode.style.setProperty('--m',(p?Math.max(0,Math.min(100,pr/p*100)):0)+'%');$('#bar').style.width='var(--m)';
+ $('#mg').textContent=pr>0?`Маржа ${Math.round(pr/p*100)}%. Десять продаж — ${fmt(pr*10)} ₽.`:'При таких цифрах продажа в минус — подними цену или найди поставщика дешевле.'}
+inp.forEach(i=>i.addEventListener('input',calc));calc();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;
+ if(t.classList.contains('rv'))t.classList.add('in');if(t.classList.contains('st'))t.classList.add('on');
+ if(t.dataset.n){tw(t,+t.dataset.n,t.dataset.u);}io.unobserve(t)}),{threshold:.35});
+document.querySelectorAll('.rv,.st,[data-n]').forEach(e=>io.observe(e));
+const rows=[...document.querySelectorAll('.bgt div')],steps=$('#steps');
+function sc(){const y=scrollY;rows.forEach((r,i)=>r.style.setProperty('--py',(-y*.06*(i+1))+'px'));
+ const r=steps.getBoundingClientRect();steps.style.setProperty('--p',Math.max(0,Math.min(1,(innerHeight*.65-r.top)/r.height)))}
+addEventListener('scroll',sc,{passive:true});sc();
+</script></body></html>
